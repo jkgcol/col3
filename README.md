@@ -3,7 +3,7 @@ Copyright (c) 2026 [jkgcol]. All rights reserved.
 
 PROPRIETARY AND CONFIDENTIAL SOFTWARE LICENSE
 
-Copyright (c) 2026 [본인 이름 또는 닉네임]. All rights reserved.
+Copyright (c) 2026 [jkgcol]. All rights reserved.
 
 1. GRANT OF OWNERSHIP AND RESTRICTIONS
 All rights, title, and interest in and to this software, source code, object
