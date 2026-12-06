@@ -9,7 +9,7 @@ Copyright (c) 2026 [jkgcol]. All rights reserved.
 All rights, title, and interest in and to this software, source code, object
 code, architecture, scripts, assets, and associated documentation (collectively,
 the "Software") are and shall remain the sole and exclusive property of
-[본인 이름 또는 닉네임] (the "Licensor"). No license, whether express, implied,
+[jkgcol] (the "Licensor"). No license, whether express, implied,
 by estoppel, or otherwise, is granted to any third party under this notice.
 
 2. PROHIBITED ACTIONS
